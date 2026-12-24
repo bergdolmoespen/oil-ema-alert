@@ -1,11 +1,11 @@
 {
   "5m": {
     "last_cross": "bearish",
-    "last_cross_time": "2026-11-20 11:25:00-05:00"
+    "last_cross_time": "2026-12-24 12:50:00-05:00"
   },
   "15m": {
-    "last_cross": "bullish",
-    "last_cross_time": "2026-12-17 21:00:00-05:00"
+    "last_cross": "bearish",
+    "last_cross_time": "2026-12-24 12:30:00-05:00"
   },
-  "confirmed_time": "bullish_2026-12-17 21:15:00-05:00_2026-12-17 21:00:00-05:00"
+  "confirmed_time": "bearish_2026-12-24 12:50:00-05:00_2026-12-24 12:30:00-05:00"
 }
